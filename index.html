@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Crypto Portfolio Tracker</title>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>📊 Crypto Portfolio Tracker</h1>
+
+    <!-- Add Asset Form -->
+    <form id="assetForm">
+      <input type="text" id="coinName" placeholder="Coin Name" required />
+      <input type="number" id="price" placeholder="Price per Coin" required />
+      <input
+        type="number"
+        id="quantity"
+        placeholder="Quantity Owned"
+        required
+      />
+      <button type="submit">Add Coin</button>
+    </form>
+
+    <!-- Holdings Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Coin</th>
+          <th>Price ($)</th>
+          <th>Quantity</th>
+          <th>Total Value ($)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="portfolioBody"></tbody>
+    </table>
+
+    <div class="total">Grand Total: $<span id="grandTotal">0.00</span></div>
+
+    <br />
+
+    <div class="chart-container">
+      <canvas id="portfolioChart"></canvas>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>
